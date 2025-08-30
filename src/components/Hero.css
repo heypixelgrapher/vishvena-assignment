@@ -1,0 +1,7 @@
+/* src/components/Hero.css */
+.hero-wrapper {
+  background-image: url('../assets/ai-solutions-bg.webp'); /* Make sure this image is in assets */
+  background-size: cover;
+  background-position: center;
+  height: 400px; /* Adjust height as needed */
+}

@@ -1,0 +1,103 @@
+/* src/components/AboutSection.css */
+.about-wrapper {
+  background-color: var(--background-white);
+  padding: 6rem 1rem;
+}
+/* ... (keep all the existing styles for .container, .about-row, etc.) */
+.about-row {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+.about-column {
+  flex: 1;
+  min-width: 300px;
+}
+.about-title {
+  color: var(--text-gray);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.about-heading {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+.about-description {
+  line-height: 1.7;
+}
+.image-container {
+  position: relative;
+}
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.counter-box {
+  position: absolute;
+  top: 45%;
+  right: 8%;
+  background-color: white;
+  padding: 1.5rem;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  text-align: center;
+  min-width: 200px;
+}
+.counter-box h3 {
+  font-size: 2.5rem;
+  color: var(--dark-navy);
+  margin-bottom: 0.5rem;
+}
+.counter-box p {
+  font-weight: 600;
+  color: var(--dark-navy);
+}
+
+
+/* === ADD THESE NEW STYLES BELOW === */
+
+.spacer {
+  height: 80px; /* Creates the space between the sections */
+}
+
+.features-row {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.feature-item {
+  flex: 1; /* Each item will take up equal space */
+  min-width: 280px;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.feature-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--primary-blue);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+}
+
+.feature-item h5 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.feature-item p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}

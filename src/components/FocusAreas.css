@@ -1,0 +1,103 @@
+/* src/components/FocusAreas.css */
+.focus-wrapper {
+  background-color: #f6f7f9; /* A light gray */
+  padding: 6rem 1rem;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: var(--text-gray);
+  max-width: 600px;
+  margin: 0 auto 3rem auto;
+}
+
+.tabs-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.tabs-container button {
+  padding: 0.75rem 1.5rem;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 1px solid var(--border-light);
+  background-color: var(--background-white);
+  color: var(--dark-navy);
+  border-radius: 30px; /* Pill shape */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.tabs-container button:hover {
+  background-color: #eef2f7;
+}
+
+.tabs-container button.active {
+  background-color: var(--primary-blue);
+  color: white;
+  border-color: var(--primary-blue);
+}
+
+.tab-content-box {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 3rem;
+  padding: 3rem;
+  background-color: var(--background-white);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  flex-wrap: wrap;
+}
+
+.content-image-column,
+.content-text-column {
+  flex: 1;
+  min-width: 300px;
+}
+
+.content-image-column img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.content-text-column h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.content-text-column p {
+  line-height: 1.7;
+}
+/* src/components/FocusAreas.css */
+/* ... (keep all the other styles as is) */
+
+.tabs-container button {
+  padding: 0.75rem 1.5rem;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 1px solid var(--border-light);
+  background-color: var(--background-white);
+  color: var(--dark-navy);
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  
+  /* ADD THESE 3 LINES FOR ICON ALIGNMENT */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ... (keep all the other styles as is) */
